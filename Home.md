@@ -1,4 +1,4 @@
-Como instalar Moodle para Xampp
+# Como instalar Moodle para Xampp
 
 Primero tienes que ir a la pagina de moodle para instalar el zip donde esta la carpeta que utilizaremos.
 
