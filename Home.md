@@ -1,5 +1,9 @@
 <H1 align="center">  Como instalar Moodle para Xampp </H1>
 
+Antes de instalar el moodle tienes que tener el Xampp, abajo dejo el link donde te enseña a instalar el xampp
+
+https://github.com/Jinquan089/UF3A4-wordpress/wiki/Manual-WordPress
+
 Primero tienes que ir a la pagina de moodle para instalar el zip donde esta la carpeta que utilizaremos.
 
 ![](https://github.com/Jinquan089/UF4A1_Moodle/blob/main/moodle1.PNG)
