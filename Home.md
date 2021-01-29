@@ -1,6 +1,4 @@
-<p align="center">
-<h1> Como instalar Moodle para Xampp </h1>
-</p>
+<H1 align="center">  Como instalar Moodle para Xampp </H1>
 
 Primero tienes que ir a la pagina de moodle para instalar el zip donde esta la carpeta que utilizaremos.
 
